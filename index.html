@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca Percy Jackson</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+  <div class="hero-content">
+    <h1>📚 Biblioteca Percy Jackson</h1>
+    <p>Estilo Netflix — explore toda a saga</p>
+  </div>
+</header>
+
+<div class="filters">
+  <button onclick="filter('all')">Todos</button>
+  <button onclick="filter('read')">Lidos</button>
+  <button onclick="filter('fav')">Favoritos</button>
+</div>
+
+<div class="row">
+
+  <div class="book" data-read="false" data-fav="false">
+    <span class="tag">1</span>
+
+    <img src="https://m.media-amazon.com/images/I/8177vV9-YHL._AC_UF1000,1000_QL80_.jpg"
+         loading="lazy">
+
+    <div class="overlay">
+      <h2>O Ladrão de Raios</h2>
+      <p>Percy descobre que é um semideus, filho de Poseidon. Ele é acusado de roubar o raio mestre de Zeus e precisa provar sua innocence enquanto viaja pelos EUA com Annabeth e Grover.</p>
+
+      <div class="actions">
+        <button class="read" onclick="toggleRead(this)">✔ Lido</button>
+        <button class="favorite" onclick="toggleFav(this)">⭐ Favoritar</button>
+        <button class="more" onclick="openModal(this)">Detalhes</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="book" data-read="false" data-fav="false">
+    <span class="tag">2</span>
+
+    <img src="https://m.media-amazon.com/images/I/816B3W+oAnL._AC_UF1000,1000_QL80_.jpg"
+         loading="lazy">
+
+    <div class="overlay">
+      <h2>O Mar de Monstros</h2>
+      <p>O Acampamento Meio-Sangue está em perigo. Percy parte em busca do Velocino de Ouro no Mar de Monstros para salvar seus amigos e proteger o acampamento.</p>
+
+      <div class="actions">
+        <button class="read" onclick="toggleRead(this)">✔ Lido</button>
+        <button class="favorite" onclick="toggleFav(this)">⭐ Favoritar</button>
+        <button class="more" onclick="openModal(this)">Detalhes</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="book" data-read="false" data-fav="false">
+    <span class="tag">3</span>
+
+    <img src="https://m.media-amazon.com/images/I/81hU8m9p+fL._AC_UF1000,1000_QL80_.jpg"
+         loading="lazy">
+
+    <div class="overlay">
+      <h2>A Maldição do Titã</h2>
+      <p>Percy precisa resgatar Annabeth e a deusa Ártemis enquanto a ameaça de Cronos cresce e a profecia dos semideuses começa a se cumprir.</p>
+
+      <div class="actions">
+        <button class="read" onclick="toggleRead(this)">✔ Lido</button>
+        <button class="favorite" onclick="toggleFav(this)">⭐ Favoritar</button>
+        <button class="more" onclick="openModal(this)">Detalhes</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="book" data-read="false" data-fav="false">
+    <span class="tag">4</span>
+
+    <img src="https://m.media-amazon.com/images/I/81gLw+K+10L._AC_UF1000,1000_QL80_.jpg"
+         loading="lazy">
+
+    <div class="overlay">
+      <h2>A Batalha do Labirinto</h2>
+      <p>Percy entra no perigoso Labirinto de Dédalo para impedir que Cronos invada o Acampamento Meio-Sangue e inicie a guerra contra os deuses.</p>
+
+      <div class="actions">
+        <button class="read" onclick="toggleRead(this)">✔ Lido</button>
+        <button class="favorite" onclick="toggleFav(this)">⭐ Favoritar</button>
+        <button class="more" onclick="openModal(this)">Detalhes</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="book" data-read="false" data-fav="false">
+    <span class="tag">5</span>
+
+    <img src="https://m.media-amazon.com/images/I/81bH9G0H-8L._AC_UF1000,1000_QL80_.jpg"
+         loading="lazy">
+
+    <div class="overlay">
+      <h2>O Último Olimpiano</h2>
+      <p>A batalha final acontece em Nova York. Percy e os semideuses defendem o Olimpo contra Cronos em uma guerra que decide o destino do mundo.</p>
+
+      <div class="actions">
+        <button class="read" onclick="toggleRead(this)">✔ Lido</button>
+        <button class="favorite" onclick="toggleFav(this)">⭐ Favoritar</button>
+        <button class="more" onclick="openModal(this)">Detalhes</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">✖</span>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
